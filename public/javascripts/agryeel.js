@@ -915,11 +915,23 @@ function ctlMainmenu() {
 //- メインメニューリンク
 //------------------------------------------------------------------------------------------------------------------
 function mainMenuLink() {
-  var navi = $(".nav-wrapper");
-  if (navi != undefined) {
-    navi.html('<a href="/menuMove"><img class="nav-image-logo"  src="/assets/image/navilogo.png"></a>')
-  }
-}
+	  var navi = $(".nav-wrapper");
+
+	  if (navi.length > 0) {
+	    navi.html(
+	      '<a href="/menuMove">' +
+	        '<img class="nav-image-logo" src="/assets/image/navilogo.png">' +
+	      '</a>' +
+	      '<a id="analytics-launch-btn" ' +
+	        'href="/analytics/launch" ' +
+	        'target="_blank" ' +
+	        'rel="noopener noreferrer">' +
+	        '<i class="material-icons">insert_chart</i>' +
+	        '<span>Analytics</span>' +
+	      '</a>'
+	    );
+	  }
+	}
 //------------------------------------------------------------------------------------------------------------------
 //- オートコンプリート無効化
 //------------------------------------------------------------------------------------------------------------------

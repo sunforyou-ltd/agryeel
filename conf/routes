@@ -571,6 +571,13 @@ GET     /:accountId/:workPlanId/:targetId/:workDate/workPlanTantouDateChangeAPI 
 #-------------------------------------------------------------------------------
 #- 作付計画元帳データ取得
 GET     /:kukakuId/:cropId/:hashu/:prev/:next/:prevyear/plandata              controllers.APIController.plandata(kukakuId: Double, cropId: Double, hashu: String, prev: Integer, next: Integer, prevyear: Integer)
+#-------------------------------------------------------------------------------
+# AicAAPI
+#-------------------------------------------------------------------------------
+GET  /api/ai/ledger  controllers.AiLedgerController.getLedger(workYear: Integer, kukakuId: Double ?= -1.0)
+GET  /api/ai/ledger/options  controllers.AiLedgerController.getOptions(workYear: Integer ?= null)
+GET  /analytics/launch         controllers.AnalyticsAuthController.launch()
+POST /analytics/sso/exchange   controllers.AnalyticsAuthController.exchange()
 
 #-------------------------------------------------------------------------------
 # SenSprout
@@ -772,5 +779,5 @@ GET     /:farmId/:year/getCost controllers.ManagementController.getCost( farmId:
 GET     /:farmId/:year/updateCost controllers.ManagementController.updateCost( farmId:Double, year:Integer)
 
 # Map static resources from the /public folder to the /assets URL path
-GET     /.well-known/pki-validation/df488890b9ceb39e683e4a76a928f6d0.txt controllers.UI.sslserverfile()
+GET     /.well-known/pki-validation/dd1b6cad089f5c4f9aeedbcc1ac72b2a.txt controllers.UI.sslserverfile()
 GET     /assets/*file               controllers.Assets.at(path="/public", file)
