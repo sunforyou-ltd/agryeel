@@ -2,11 +2,8 @@ package controllers;
 
 import java.io.File;
 
-import play.libs.Json;
 import play.mvc.Controller;
 import play.mvc.Result;
-
-import com.fasterxml.jackson.databind.node.ObjectNode;
 
 public class UI extends Controller {
 
@@ -18,7 +15,7 @@ public class UI extends Controller {
         return ok(views.html.ui.render());
     }
     public static Result sslserverfile() {
-        File file = new File("C:\\agryeel\\public\\.well-known\\pki-validation\\dd1b6cad089f5c4f9aeedbcc1ac72b2a.txt");
+        File file = new File("C:\\agryeel\\public\\.well-known\\pki-validation\\04474047e02621359f90bac99bccbd6f.txt");
         return ok(file);
     }
 }

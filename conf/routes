@@ -779,5 +779,5 @@ GET     /:farmId/:year/getCost controllers.ManagementController.getCost( farmId:
 GET     /:farmId/:year/updateCost controllers.ManagementController.updateCost( farmId:Double, year:Integer)
 
 # Map static resources from the /public folder to the /assets URL path
-GET     /.well-known/pki-validation/dd1b6cad089f5c4f9aeedbcc1ac72b2a.txt controllers.UI.sslserverfile()
+GET     /.well-known/pki-validation/04474047e02621359f90bac99bccbd6f.txt controllers.UI.sslserverfile()
 GET     /assets/*file               controllers.Assets.at(path="/public", file)
